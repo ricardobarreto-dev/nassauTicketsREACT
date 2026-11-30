@@ -1,4 +1,5 @@
 node_modules/
+backend/data.json
 .env
 .env.*
 !.env.example
@@ -8,3 +9,5 @@ coverage/
 .DS_Store
 .vscode/
 .idea/
+
+Atividade - Sistema para controle de atendimento.pdf

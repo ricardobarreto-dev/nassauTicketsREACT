@@ -1,8 +1,9 @@
-# Telas previstas
+# Telas implementadas
 
-1. **Totem**: três botões grandes para senha prioritária, retirada de exames e geral; exibe a senha emitida.
-2. **Painel**: senha atual, guichê, últimas cinco chamadas e aviso de áudio.
-3. **Atendente**: login, próxima senha, chamar novamente, iniciar e finalizar.
-4. **Gestor**: resumo diário/mensal, detalhamento das senhas e auditoria.
+1. **Totem**: ações grandes para SP, SE e SG, estado do expediente e confirmação da senha.
+2. **Painel**: chamada atual, guichê, últimas cinco chamadas, quantidade aguardando e áudio.
+3. **Login**: usuário, senha, erro e credencial demonstrativa.
+4. **Atendimento**: próxima senha, chamar novamente, não comparecimento, início e finalização, com tentativas e horários.
+5. **Gestão**: seletor diário/mensal, totais, resumo por tipo, detalhamento e auditoria.
 
-As telas devem manter contraste acessível, feedback de carregamento e mensagem amigável quando a API estiver indisponível.
+As telas usam contraste, foco visível, mensagens de estado, responsividade e navegação por teclado.
